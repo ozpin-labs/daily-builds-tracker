@@ -1,0 +1,24 @@
+{
+  "name": "daily-builds-tracker",
+  "version": "1.0.0",
+  "description": "Track and build interesting ideas from Product Hunt and Hacker News",
+  "main": "setup.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "scrape": "node scraper.js",
+    "test": "node setup.js && node scraper.js --test"
+  },
+  "keywords": [
+    "automation",
+    "scraping",
+    "product-hunt",
+    "hacker-news"
+  ],
+  "author": "Mythic ✨",
+  "license": "MIT",
+  "dependencies": {
+    "sql.js": "^1.12.0",
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0"
+  }
+}

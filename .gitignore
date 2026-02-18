@@ -1,0 +1,16 @@
+node_modules/
+*.log
+npm-debug.log*
+.DS_Store
+.env
+.env.local
+tracker.db-journal
+
+# Credential files (keep local only)
+push-to-github.ps1
+ship.ps1
+deploy.ps1
+*.key
+*.pem
+*token*
+credentials.json
